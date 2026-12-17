@@ -81,5 +81,4 @@ Notes
 * Per-account/character data lives in your SQL databases and is never touched.
 * Run the localized client only through the shortcut: the launcher injects the English-profile hooks.
 * The English text includes machine translation that has not been fully proofread.
-* Only use this on files you are entitled to use. The package does not include or redistribute the game
-  data itself; it includes text and art that were derived from or adapted for it.
+* Only use this on files you are entitled to use. The package does not include or redistribute any game data.
