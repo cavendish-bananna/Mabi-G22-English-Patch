@@ -69,13 +69,7 @@ What is localized
 
 What is deliberately NOT included
 ---------------------------------
-Nothing that changes drops, rates or economy is shipped. Your files keep their original values for:
-* drop tables (ItemDropType) and item availability additions,
-* drop-rate, EXP, skill-training and commerce rate events (the original CompensationTable, LocalData and
-  NPCClient event settings stay as the leak shipped them),
-* shop stock additions, free Pon appearance/rebirth prices, free bag kits and style tab grants,
-* elf equipment race-restriction changes, premium character-card flags and the shortened rebirth wait.
-The localization never edits these. If you want different rates, edit the original server files.
+Rate modifications (EXP, drop, etc.) You can modify the server files directly to set those!
 
 Notes
 -----
